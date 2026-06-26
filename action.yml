@@ -25,6 +25,6 @@ branding:
   icon: message-circle
   color: gray-dark
 runs:
-  using: "node12"
+  using: "node24"
   main: "dist/index.js"
   
